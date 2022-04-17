@@ -95,9 +95,6 @@ Steps taken:
 
         C:\Qt\5.12.8\msvc2017_64\bin
 
-
-
-
 4.  Opened the "x64 Native Tools Command Prompt for VS 2022" prompt, and then built the application using my new top-level Makefile:
 
         cd C:\Users\jeffr\Documents\Research\Intan-RHX\Intan-RHX
@@ -112,5 +109,3 @@ Steps taken:
         nmake release
         windeployqt --dir release-deploy release\IntanRHX.exe
         cp release\IntanRHX.exe ..\Intan-RHX\kernel.cl ..\Intan-RHX\libraries\Windows\okFrontPanel.dll release-deploy
-
-    [This build process seemed to use the cl compiler, and when using another prompt it complained about not having cl, so possibly "C++ Clang Compiler for Windows (10.0.0)" from VS is necessary. On the other hand, maybe qmake selected that automatically because it was available, but it would have fallen back to something else if it wasn't, such as MinGW if that had been installed with Qt.]
