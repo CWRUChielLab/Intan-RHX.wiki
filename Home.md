@@ -2,6 +2,8 @@
 
 ### Notes on Compiling on Windows
 
+NOTE: This may also be a useful reference: https://intantech.com/files/Intan_RHX_source_code_setup.pdf
+
 1.  Installed Visual Studio Community 2022:
 
     https://visualstudio.microsoft.com/
