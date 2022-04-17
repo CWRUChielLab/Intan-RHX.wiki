@@ -33,7 +33,7 @@ NOTE: This may also be a useful reference: https://intantech.com/files/Intan_RHX
 
         C:\Qt\5.12.8\msvc2017_64\bin
 
-4.  Opened the "x64 Native Tools Command Prompt for VS 2022" prompt, and then built the application using my new top-level Makefile:
+4.  Opened the "x64 Native Tools Command Prompt for VS 2022" prompt, and then built the application using my new Makefile:
 
         cd C:\Users\jeffr\Documents\Research\Intan-RHX\Intan-RHX
         nmake
