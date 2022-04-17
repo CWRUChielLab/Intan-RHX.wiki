@@ -48,4 +48,4 @@ NOTE: This may also be a useful reference: https://intantech.com/files/Intan_RHX
         windeployqt --dir release-deploy release\IntanRHX.exe
         cp release\IntanRHX.exe ..\kernel.cl ..\libraries\Windows\okFrontPanel.dll release-deploy
 
-5. Rename and zip the `release-deploy` directory for distribution.
+5. Renamed and zipped the `release-deploy` directory for distribution.
