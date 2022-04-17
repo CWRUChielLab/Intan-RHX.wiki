@@ -15,7 +15,7 @@
 
     https://www.qt.io/download-qt-installer
 
-    Downloaded and ran the online installer, selected "Custom installation", checked "Archive" and re-ran the filter, then installed the following components:
+    Using Qt Online Installer for Windows, selected "Custom installation", checked "Archive" and re-ran the filter, then installed the following components:
 
     - Qt 5.12.8:
       - MSVC 2017 64-bit
