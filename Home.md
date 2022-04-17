@@ -50,7 +50,7 @@ Steps taken:
 
         C:\Qt\5.12.8\msvc2017_64\bin
 
-10. Opened the command prompt, and then deployed the application:
+10. Opened the command prompt, and then created a deployable directory with the application:
 
         cd C:\Users\jeffr\Documents\Research\Intan-RHX\build-IntanRHX-Desktop_Qt_5_12_8_MSVC2017_64bit-Release
         windeployqt --dir release-deploy release\IntanRHX.exe
