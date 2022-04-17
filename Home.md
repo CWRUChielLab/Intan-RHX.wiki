@@ -2,7 +2,7 @@
 
 ### Notes on Compiling on Windows
 
-#### April 16, 2022
+April 16, 2022
 
 I initially followed these instructions, dated 2022-02-28:
 
@@ -36,7 +36,7 @@ Steps taken:
 
 4.  `File > Open File or Project`, selected `IntanRHX.pro` from the Intan-RHX repo.
 
-5.  `Configure Project`, selected only option: "Desktop Qt 5.12.8 MSVC2017 64bit"
+5.  "Configure Project", selected only option: "Desktop Qt 5.12.8 MSVC2017 64bit"
 
 6.  Changed Debug to Release in the bottom-left corner, above the "Run" button (green arrow).
 
