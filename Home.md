@@ -20,7 +20,7 @@ Steps taken:
 
     https://www.qt.io/download-qt-installer
 
-2.  Custom install, checked "Archive" and re-ran filter, then installed the following components:
+2.  Selected "Custom installation", checked "Archive" and re-ran filter, then installed the following components:
 
     - Qt 5.12.8
       - MSVC 2017 64-bit
