@@ -45,3 +45,13 @@ Steps taken:
 8.  Clicked the "Run" button in bottom-left corner (green arrow).
 
     Worked, but got non-fatal errors at runtime: "Cannot load kernel file to read. Is kernel.cl present?". The instructions suggested this might happen. Clicking past these message allowed the program to run anyway.
+
+9.  Added this to the end of my Path environment variable:
+
+        C:\Qt\5.12.8\msvc2017_64\bin
+
+10. Opened the command prompt, and then deployed the application:
+
+        cd C:\Users\jeffr\Documents\Research\Intan-RHX\build-IntanRHX-Desktop_Qt_5_12_8_MSVC2017_64bit-Release
+        windeployqt --dir release-deploy release\IntanRHX.exe
+        cp release\IntanRHX.exe ..\Intan-RHX\kernel.cl ..\Intan-RHX\libraries\Windows\okFrontPanel.dll release-deploy
