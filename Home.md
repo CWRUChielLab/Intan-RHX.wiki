@@ -59,3 +59,58 @@ Steps taken:
 11. Tested that double-clicking the application from the `release-deploy` directory worked.
 
 12. Renamed the `release-deploy` directory to include the version name and zipped it for distribution.
+
+
+
+
+
+### Notes on Compiling on Windows
+
+1.  Installed Visual Studio Community 2022:
+
+    https://visualstudio.microsoft.com/
+
+    Using Visual Studio Installer, installed:
+
+    - Workloads:
+        - Desktop development with C++
+
+2.  Installed Qt 5:
+
+    https://www.qt.io/download-qt-installer
+
+    Downloaded and ran the online installer, selected "Custom installation", checked "Archive" and re-ran the filter, then installed the following components:
+
+    - Qt 5.12.8:
+      - MSVC 2017 64-bit
+    - Developer and Designer Tools:
+      - Qt Creator 7.0.0 (items below were all selected automatically):
+        - Qt Creator 7.0.0 CDB Debugger Support
+        - Debugging Tools for Windows
+        - Qt Design Studio 3.2.0
+        - CMake 3.21.1 64-bit
+        - Ninja 1.10.2
+
+3.  Added this to the end of my Path environment variable:
+
+        C:\Qt\5.12.8\msvc2017_64\bin
+
+
+
+
+4.  Opened the "x64 Native Tools Command Prompt for VS 2022" prompt, and then built the application using my new top-level Makefile:
+
+        cd C:\Users\jeffr\Documents\Research\Intan-RHX\Intan-RHX
+        nmake
+
+    which is essentially the same as this (with extra steps like copying a README and license file):
+
+        cd C:\Users\jeffr\Documents\Research\Intan-RHX\Intan-RHX
+        mkdir build
+        cd build
+        qmake ..\IntanRHX.pro
+        nmake release
+        windeployqt --dir release-deploy release\IntanRHX.exe
+        cp release\IntanRHX.exe ..\Intan-RHX\kernel.cl ..\Intan-RHX\libraries\Windows\okFrontPanel.dll release-deploy
+
+    [This build process seemed to use the cl compiler, and when using another prompt it complained about not having cl, so possibly "C++ Clang Compiler for Windows (10.0.0)" from VS is necessary. On the other hand, maybe qmake selected that automatically because it was available, but it would have fallen back to something else if it wasn't, such as MinGW if that had been installed with Qt.]
