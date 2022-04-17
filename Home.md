@@ -46,4 +46,4 @@ NOTE: This may also be a useful reference: https://intantech.com/files/Intan_RHX
         qmake ..\IntanRHX.pro
         nmake release
         windeployqt --dir release-deploy release\IntanRHX.exe
-        cp release\IntanRHX.exe ..\Intan-RHX\kernel.cl ..\Intan-RHX\libraries\Windows\okFrontPanel.dll release-deploy
+        cp release\IntanRHX.exe ..\kernel.cl ..\libraries\Windows\okFrontPanel.dll release-deploy
