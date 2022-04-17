@@ -47,3 +47,5 @@ NOTE: This may also be a useful reference: https://intantech.com/files/Intan_RHX
         nmake release
         windeployqt --dir release-deploy release\IntanRHX.exe
         cp release\IntanRHX.exe ..\kernel.cl ..\libraries\Windows\okFrontPanel.dll release-deploy
+
+5. Rename and zip the `release-deploy` directory for distribution.
