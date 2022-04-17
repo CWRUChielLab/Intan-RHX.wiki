@@ -55,3 +55,7 @@ Steps taken:
         cd C:\Users\jeffr\Documents\Research\Intan-RHX\build-IntanRHX-Desktop_Qt_5_12_8_MSVC2017_64bit-Release
         windeployqt --dir release-deploy release\IntanRHX.exe
         cp release\IntanRHX.exe ..\Intan-RHX\kernel.cl ..\Intan-RHX\libraries\Windows\okFrontPanel.dll release-deploy
+
+11. Tested that double-clicking the application from the `release-deploy` directory worked.
+
+12. Renamed the `release-deploy` directory to include the version name and zipped it for distribution.
